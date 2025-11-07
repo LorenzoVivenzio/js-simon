@@ -1,0 +1,7 @@
+const form = document.querySelector("form")
+const timerElem = document.querySelector(".timer")
+const casellaUnoElem = document.getElementById("casella-uno") 
+const casellaDueElem = document.getElementById("casella-due") 
+const casellaTreElem = document.getElementById("casella-tre") 
+const casellaQuattroElem = document.getElementById("casella-quattro") 
+const casellaCinqueElem = document.getElementById("casella-cinque") 
